@@ -1,0 +1,312 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohamed Abdelmonem | Backend Developer Portfolio</title>
+    <!-- Premium Iconic Font Asset -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Link to external custom majestic stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MAGIC AMBIENT BACKGROUND SYSTEM -->
+    <div class="space-void">
+        <div class="stars-layer-1"></div>
+        <div class="stars-layer-2"></div>
+        <div class="nebula-purple"></div>
+        <div class="nebula-blue"></div>
+        <div class="nebula-magenta"></div>
+    </div>
+
+    <!-- STICKY CELESTIAL NAVIGATION HEADER -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo data-trigger" data-page="home">Mohamed Abdelmonem<span></span></a>
+            
+            <ul class="nav-links">
+                <li><span class="nav-item data-trigger active-nav" data-page="home">Home</span></li>
+                <li><span class="nav-item data-trigger" data-page="about">About</span></li>
+                <li><span class="nav-item data-trigger" data-page="projects">Projects</span></li>
+                <li><span class="nav-item data-trigger" data-page="skills">Skills</span></li>
+                <li><span class="nav-item data-trigger" data-page="contact">Contact</span></li>
+            </ul>
+
+            <span class="nav-btn data-trigger" data-page="contact">
+                Get In Touch <i class="fa-solid fa-arrow-right-long"></i>
+            </span>
+        </div>
+    </header>
+
+    <!-- CONTENT PORTFOLIO MATRIX CHASSIS -->
+    <main class="container">
+
+        <!-- VIEW 1: HOME CONSOLE -->
+        <section id="home" class="luxury-page active-view hero-section">
+            <div class="hero-layout">
+                <div class="hero-text">
+                    <h1 class="font-serif-majestic gradient-text">
+                        Building Fast Backend Engines & Solid Databases with .NET
+                    </h1>
+                    <p class="hero-lead">
+                        I specialize in creating clean web APIs, optimizing database performance, and building secure data pipelines. I am a computer engineering student at Alexandria University.
+                    </p>
+                    <div class="hero-actions">
+                        <span class="action-btn primary data-trigger" data-page="projects">
+                            View Projects <i class="fa-solid fa-compass"></i>
+                        </span>
+                        <span class="action-btn secondary data-trigger" data-page="about">
+                            About Me <i class="fa-solid fa-terminal"></i>
+                        </span>
+                    </div>
+                </div>
+                
+                  <div class="hero-image-container">
+                      <div class="profile-frame">
+        <!-- Change the src attribute to map your local file name exactly -->
+                        <img src="IMG-20250401-WA0117.jpg" alt="Mohamed Abdelmonem Profile Image" class="profile-img">
+                       <div class="frame-glow-line"></div>
+                     </div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- VIEW 2: ABOUT -->
+        <section id="about" class="luxury-page about-section">
+            <div class="section-header">
+                <h2 class="section-title">My Development Approach</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I focus on building the invisible code that makes websites fast, stable, and secure. My work is all about writing clean C# servers, building dependable ASP.NET Core web APIs, and making sure databases can handle heavy user traffic smoothly without locking up. By combining university theory at Alexandria University with real-world freelance projects, I build high-quality backend code that helps businesses grow.
+                    </p>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.02);">
+                        <div>
+                            <h5 style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); margin-bottom: 5px;">How I Work</h5>
+                            <p style="font-size: 13px; color: var(--text-secondary); font-weight: 300;">I follow Domain-Driven Design (DDD) to keep code clean and organized. I use asynchronous programming techniques in C# to keep code fast and build secure API filters to protect private information.</p>
+                        </div>
+                        <div>
+                            <h5 style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); margin-bottom: 5px;">What I Deliver</h5>
+                            <p style="font-size: 13px; color: var(--text-secondary); font-weight: 300;">Fast database query speeds, error-free data handling during heavy traffic, and highly optimized database tables that easily scale up as your user base grows.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <aside class="skills-wrapper">
+                    <div class="skills-title">
+                        <i class="fa-solid fa-fingerprint"></i> Quick Facts
+                    </div>
+                    <div class="skills-grid">
+                        <div class="skill-category stack-color">
+                            <h4><i class="fa-solid fa-building-columns"></i> University</h4>
+                            <p>Faculty Of Engineering, Alexandria University</p>
+                        </div>
+                        <div class="skill-category data-color">
+                            <h4><i class="fa-solid fa-graduation-cap"></i> Experience</h4>
+                            <p>Bibliotheca Alexandrina — Software Intern</p>
+                            <p style="margin-top: 5px;">EZZ Steel Corporation — IT Trainee</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- VIEW 3: PROJECTS -->
+        <section id="projects" class="luxury-page projects-section">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="portfolio-grid">
+                
+                <!-- Project 1 -->
+                <div class="portfolio-card api-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1000&auto=format&fit=crop" alt="Database Architecture Backplane" class="project-screenshot">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-flex">
+                            <span class="tech-badge"><i class="fa-solid fa-server"></i> Web Application</span>
+                            <a href="http://coursesplatform.runasp.net/" target="_blank" class="live-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                        <h3>AMG Courses Platform</h3>
+                        <p>
+                            A professional online learning system. I built the secure backend API using ASP.NET Core and designed a relational SQL Server database layout. I optimized the queries so the site loads fast even when many students are using it at the same time.
+                        </p>
+                        <div class="tech-list">
+                            <span class="badge-purple">ASP.NET Core</span>
+                            <span class="badge-cyan">SQL Server</span>
+                            <span class="badge-magenta">EF Core</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card design-card">
+                    <div class="project-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?q=80&w=1000&auto=format&fit=crop" alt="Interface Layout Modularity" class="project-screenshot">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-flex">
+                            <span class="tech-badge"><i class="fa-solid fa-bezier-curve"></i> Front-End Template</span>
+                            <a href="https://moh-abdelmonem.github.io/Kasper/" target="_blank" class="live-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                        </div>
+                        <h3>Kasper Website Layout</h3>
+                        <p>
+                            A modern, fully responsive website template designed to fit perfectly on any device. Built with pixel-perfect attention to detail using modular CSS, fluid animations, and clean components for cross-device compatibility.
+                        </p>
+                        <div class="tech-list">
+                            <span class="badge-cyan">HTML5 / CSS3</span>
+                            <span class="badge-purple">UI Geometry</span>
+                            <span class="badge-magenta">Git Architecture</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- VIEW 4: SKILLS -->
+        <section id="skills" class="luxury-page projects-section">
+            <div class="section-header">
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+            <div class="portfolio-grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));">
+                
+                <div class="skills-wrapper">
+                    <div class="skills-title"><i class="fa-solid fa-code"></i> 01 / Backend Web</div>
+                    <div class="skills-grid">
+                        <div class="skill-category stack-color">
+                            <p>Advanced object-oriented programming in C#, .NET Core frameworks, multi-layered ASP.NET Core architectures, and secure asynchronous REST APIs.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skills-title"><i class="fa-solid fa-database"></i> 02 / Databases</div>
+                    <div class="skills-grid">
+                        <div class="skill-category data-color">
+                            <p>Relational table management in Microsoft SQL Server, database design using SSMS, Entity Framework Core data streams, and database query optimization.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-wrapper">
+                    <div class="skills-title"><i class="fa-solid fa-microchip"></i> 03 / Hardware & Tools</div>
+                    <div class="skills-grid">
+                        <div class="skill-category arch-color">
+                            <p>VHDL logic design, SIC/XE Assembly language programming, modular frontend components integration, and professional Git code version control.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- VIEW 5: CONTACT -->
+        <section id="contact" class="luxury-page about-section">
+            <div class="section-header">
+                <h2 class="section-title">Send Me A Message</h2>
+            </div>
+            <div class="about-grid" style="align-items: start;">
+                <div class="about-text" style="padding-right: 20px;">
+                    <p style="font-size: 1.2rem; color: #fff; font-weight: 400; margin-bottom: 20px;">Let's build something great together.</p>
+                    <p>If you need a reliable backend developer to build secure web APIs, optimize your database performance, or help you finish your software freelance projects, fill out the form to contact me directly.</p>
+                    
+                    <div style="margin-top: 40px; display: flex; flex-direction: column; gap: 15px;">
+                        <div style="display: flex; align-items: center; gap: 15px; font-size: 14px; color: var(--text-secondary);">
+                            <i class="fa-solid fa-envelope" style="color: var(--primary); width: 20px;"></i> 
+                            <span>mo7amed112005@gmail.com</span>
+                        </div>
+                        <div style="display: flex; align-items: center; gap: 15px; font-size: 14px; color: var(--text-secondary);">
+                            <i class="fa-solid fa-location-dot" style="color: var(--accent-cyan); width: 20px;"></i> 
+                            <span>Alexandria, Egypt</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Premium Form Processing Module -->
+                <div class="skills-wrapper">
+                    <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" style="display: flex; flex-direction: column; gap: 20px;">
+                        <div style="display: flex; flex-direction: column; gap: 6px;">
+                            <label>Your Name</label>
+                            <input type="text" name="name" required placeholder="Enter your full name">
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 6px;">
+                            <label>Your Email</label>
+                            <input type="email" name="email" required placeholder="Enter your email address">
+                        </div>
+                        <div style="display: flex; flex-direction: column; gap: 6px;">
+                            <label>Your Message</label>
+                            <textarea name="message" rows="4" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="mail-action">
+                            Send Email <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SECURE MASTER FRAMEWORK FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div>© 2026 Mohamed Abdelmonem.</div>
+            <div class="footer-meta">
+                <a href="https://github.com/Moh-Abdelmonem" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+                <a href="https://www.linkedin.com/in/mohamed-%D9%90abdelmonem-a59a84395/" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script routing link engine controller -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const pageTriggers = document.querySelectorAll(".data-trigger");
+            const layoutPages = document.querySelectorAll(".luxury-page");
+
+            pageTriggers.forEach(trigger => {
+                trigger.addEventListener("click", () => {
+                    const desiredPageId = trigger.getAttribute("data-page");
+                    const targetElement = document.getElementById(desiredPageId);
+
+                    if (!targetElement) return;
+
+                    layoutPages.forEach(page => {
+                        if (page.classList.contains("active-view")) {
+                            page.style.opacity = "0";
+                            page.style.transform = "translateY(5px)";
+                            setTimeout(() => {
+                                page.classList.remove("active-view");
+                            }, 250);
+                        }
+                    });
+
+                    setTimeout(() => {
+                        targetElement.classList.add("active-view");
+                        setTimeout(() => {
+                            targetElement.style.opacity = "1";
+                            targetElement.style.transform = "translateY(0)";
+                        }, 50);
+                    }, 260);
+
+                    pageTriggers.forEach(btn => {
+                        if (btn.getAttribute("data-page") === desiredPageId) {
+                            btn.classList.add("active-nav");
+                        } else {
+                            btn.classList.remove("active-nav");
+                        }
+                    });
+
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
